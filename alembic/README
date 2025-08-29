@@ -1,0 +1,5 @@
+This directory contains Alembic migration scripts for the hospital_cli project.
+
+- env.py: Alembic environment setup
+- script.py.mako: Template for migration scripts
+- Versions/: Migration scripts will be stored here
