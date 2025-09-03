@@ -7,8 +7,8 @@ name = "pypi"
 python_version = "3.13"
 
 [packages]
-click = "*"
 sqlalchemy = "*"
+click = "*"
 
 [dev-packages]
 pytest = "*"
